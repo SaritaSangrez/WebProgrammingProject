@@ -1,0 +1,37 @@
+/* Mission Section */
+.mission {
+    padding: 40px 0;
+    text-align: center;
+    background-color: #b29c7c;
+    color:#f0f0f0;
+    border-radius:8px;
+}
+
+.mission p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 18px;
+}
+
+/* Glowing animation for headings */
+.glow {
+    font-size: 36px;
+    color: #fff;
+    text-shadow: 0 0 8px #ffcc00, 0 0 16px #ffcc00, 0 0 32px #ff9900;
+    animation: glowPulse 2s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+    0% {
+        text-shadow: 0 0 8px #ffcc00, 0 0 16px #ffcc00, 0 0 32px #ff9900;
+        transform: scale(1);
+    }
+    50% {
+        text-shadow: 0 0 16px #ffe066, 0 0 32px #ffcc00, 0 0 48px #ff6600;
+        transform: scale(1.025); /* text grows slightly */
+    }
+    100% {
+        text-shadow: 0 0 8px #ffcc00, 0 0 16px #ffcc00, 0 0 32px #ff9900;
+        transform: scale(1);
+    }
+}

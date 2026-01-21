@@ -1,0 +1,97 @@
+.blogPosts {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.blogCard {
+  display: flex;
+  align-items: flex-start;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  gap: 15px;
+}
+
+.blogCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* Image as icon on left */
+.blogCard img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Content container */
+.blogCardContent {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.blogCardContent h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #251a00;
+}
+
+.blogCardContent p {
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Read More / Show Less button */
+.btn {
+  display: inline-block;
+  background: #a48147;
+  color: white;
+  padding: 10px 20px; /* bigger padding */
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+  cursor: pointer;
+  font-size: 14px; /* bigger font */
+  width: auto; /* expand based on text */
+}
+
+.btn:hover {
+  background: #fadf88;
+  color: #251a00;
+}
+
+/* Full content */
+.blogFull {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .blogCard {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .blogCard img {
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+  }
+
+  .blogCardContent {
+    align-items: center;
+  }
+}
+

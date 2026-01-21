@@ -1,0 +1,33 @@
+.footer {
+  background-color: #382e1d;
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.flexRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footerContact {
+  margin-bottom: 10px;
+}
+
+.footerSocial a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.footerSocial a:hover {
+  color: #e4b572;
+  transform: scale(1.2);
+}

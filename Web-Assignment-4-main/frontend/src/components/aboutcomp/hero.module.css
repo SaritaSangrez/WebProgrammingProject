@@ -1,0 +1,31 @@
+/* Hero variation for About */
+.aboutHero {
+    position: relative;
+    background: none; /* remove direct background */
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    overflow: hidden; /* ensures blur doesn’t spill out */
+}
+
+/* blurred background layer */
+.aboutHero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url("../../images/about.jpg") no-repeat center center/cover;
+    filter: blur(6px) brightness(0.7); /* blur + darken for readability */
+    z-index: 0;
+}
+
+/* text content stays above */
+.aboutHero .heroContent {
+    position: relative;
+    z-index: 1;
+}

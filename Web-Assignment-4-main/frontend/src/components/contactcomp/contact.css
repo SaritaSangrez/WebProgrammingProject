@@ -1,0 +1,102 @@
+/* Hero variation for Contact */
+.contactHero {
+    position: relative;
+    background: none;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color:#251a00;
+    overflow: hidden;
+}
+.contactHero::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: url("../../images/contact.png") no-repeat center 20%/cover;
+    filter: brightness(0.6);
+    z-index: 0;
+}
+
+.contactHero .heroContent {
+    position: relative;
+    z-index: 1;
+
+/* Bounce-In Animation for Contact Title */
+
+  
+    color: #251a00;
+  display: inline-block;
+  white-space: nowrap;
+  animation: slideRight 5s linear infinite;
+  font-size: 24px;
+  font-weight: bold;
+  
+
+}
+
+/* Marquee animation */
+@keyframes slideRight {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+
+
+
+
+/* Contact Section */
+.contactSection {
+    padding: 10px 0;
+}
+
+.contactFlex {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.contactForm, .contactInfo {
+    flex: 1;
+    min-width: 300px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.contactForm h3, .contactInfo h3 {
+    margin-bottom: 15px;
+    color: #251a00;
+}
+
+.contactForm input,
+.contactForm textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.contactForm input:focus,
+.contactForm textarea:focus {
+    border-color: #a48147;
+    outline: none;
+    box-shadow: 0 0 5px rgba(164,129,71,0.6);
+}
+
+.map {
+    margin-top: 15px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+

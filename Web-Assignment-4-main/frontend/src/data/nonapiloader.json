@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "image": "Karachibiryani.jpg",
+    "title": "Biryani",
+    "description": "A delicious rice and meat dish full of flavor.",
+    "ingredients": ["Placeholder ingredient 1", "Placeholder ingredient 2"],
+    "steps": "Step by step instructions go here..."
+  },
+  {
+    "id": 2,
+    "image": "nihari.jfif",
+    "title": "Nihari",
+    "description": "A slow-cooked stew popular in South Asia.",
+    "ingredients": ["Placeholder ingredient A", "Placeholder ingredient B"],
+    "steps": "Step by step instructions go here..."
+  },
+  {
+    "id": 3,
+    "image": "sajji.jfif",
+    "title": "Sajji",
+    "description": "Whole roasted lamb or chicken marinated with spices.",
+    "ingredients": ["Placeholder ingredient X", "Placeholder ingredient Y"],
+    "steps": "Step by step instructions go here..."
+  },
+  {
+    "id": 4,
+    "image": "Haleem.jfif",
+    "title": "Haleem",
+    "description": "A thick stew made with wheat, barley, lentils, and meat.",
+    "ingredients": ["Placeholder ingredient M", "Placeholder ingredient N"],
+    "steps": "Step by step instructions go here..."
+  },
+  {
+    "id": 5,
+    "image": "chaplikebab.jpg",
+    "title": "Chapli Kebab",
+    "description": "A spicy minced meat kebab fried to perfection.",
+    "ingredients": ["Placeholder ingredient P", "Placeholder ingredient Q"],
+    "steps": "Step by step instructions go here..."
+  },
+  {
+    "id": 6,
+    "image": "Tiramisu.jfif",
+    "title": "Tiramisu",
+    "description": "Coffee-soaked Italian dessert.",
+    "ingredients": ["Placeholder ingredient A", "Placeholder ingredient B"],
+    "steps": "Step by step instructions go here..."
+  },
+  {
+    "id": 7,
+    "image": "Buritto.jfif",
+    "title": "Burrito",
+    "description": "A flour tortilla wrapped with rice, beans, meat, and veggies.",
+    "ingredients": ["Placeholder ingredient A", "Placeholder ingredient B"],
+    "steps": "Step by step instructions go here..."
+  },
+  {
+    "id": 8,
+    "image": "fries.jfif",
+    "title": "Fries",
+    "description": "Crispy golden fries, perfectly seasoned.",
+    "ingredients": ["Placeholder ingredient A", "Placeholder ingredient B"],
+    "steps": "Step by step instructions go here..."
+  }
+]

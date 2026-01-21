@@ -1,0 +1,33 @@
+.team {
+  padding: 40px 0;
+  text-align: center;
+}
+
+.teamGrid {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+  color: #251a00;
+}
+
+.teamCard {
+  background-color: #f0f0f0;
+  border-radius: 8px;
+  width: 250px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.teamCard:hover {
+  transform: scale(1.05);
+}
+
+.teamCard img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}

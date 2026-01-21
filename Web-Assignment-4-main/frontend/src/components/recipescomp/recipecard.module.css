@@ -1,0 +1,54 @@
+/* src/components/recipescomp/RecipeCard.module.css */
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 280px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+  width: 79%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.detailsSummary {
+  display: inline-block;
+  background: #a48147;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.detailsSummary:hover {
+  background: #fadf88;
+  color: #251a00;
+}
+
+.detailsSummary::-webkit-details-marker {
+  display: none;
+}
+
+.detailsContent {
+  margin-top: 15px;
+  text-align: left;
+  font-size: 14px;
+  background: #fafafa;
+  padding: 10px;
+  border-radius: 6px;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+}
